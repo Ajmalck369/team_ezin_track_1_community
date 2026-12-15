@@ -3,11 +3,11 @@ main = "src/index.js"
 compatibility_date = "2026-01-01"
 
 [vars]
-ALLOWED_ORIGIN = "http://localhost:5173"
+ALLOWED_ORIGIN = "https://quest-39q.pages.dev"
 DEMO_MODE = "true"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "emirates-quest-db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "a67eca69-29bb-469b-9f19-44138bc38d4a"
 migrations_dir = "migrations"
